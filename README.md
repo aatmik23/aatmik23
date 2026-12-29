@@ -1,7 +1,7 @@
-## Aatmik Mishra 
-# Application Security Enthusiast | Web VAPT | Backend & Full-Stack Developer
+# Aatmik Mishra 
+## Application Security Enthusiast | Web VAPT | Backend & Full-Stack Developer
 I build web applications, understand how they work under the hood, and test them from an attacker's perspective.
-I'm a B.Tech Computer Science student (2028) at Babu Banarasi Das University, Lucknow, interested in Application Security, Web Security, Backend Engineering, and building secure software.
+I'm a B.Tech Computer Science student (2028), interested in Application Security, Web Security, Backend Engineering, and building secure software.
 My goal is simple: Build secure systems. Understand how they break. Make them stronger
 
 
